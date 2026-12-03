@@ -1,0 +1,86 @@
+[
+  {
+    "source_title": "Real Estate (Regulation and Development) Act, 2016 (RERA)",
+    "source_url": "https://www.indiacode.nic.in",
+    "tags": ["rera", "carpet area", "escrow", "builder", "defect liability", "allottee", "registration"],
+    "state": "All India",
+    "excerpt": "Under RERA 2016, promoters must register residential/commercial projects (generally >500 sq. m. or >8 apartments) with the State RERA before advertising or selling. Promoters must deposit 70% of buyer collections in a separate escrow account for project land and construction costs, disclose sanctioned plans and timelines, sell based on Carpet Area (net usable floor area excluding external walls, service shafts, exclusive balconies/verandahs, and open terraces), and rectify structural defects brought to notice within 5 years of possession."
+  },
+  {
+    "source_title": "Ministry of Housing and Urban Affairs (MoHUA) — Housing & Tenancy Guidance",
+    "source_url": "https://mohua.gov.in",
+    "tags": ["mohua", "tenancy", "rent", "model tenancy act", "pmay", "urban housing"],
+    "state": "All India",
+    "excerpt": "MoHUA oversees national urban housing policies, RERA implementation coordination, and the Model Tenancy Act framework (which states adopt or adapt to regulate rental agreements, security deposits, and Rent Authorities). Because housing and rent control are state-administered, exact tenancy rules depend on the respective state legislation."
+  },
+  {
+    "source_title": "Registration Act, 1908 & Indian Stamp Act, 1899",
+    "source_url": "https://www.indiacode.nic.in",
+    "tags": ["registration", "stamp duty", "sale deed", "sub-registrar", "encumbrance", "title"],
+    "state": "All India",
+    "excerpt": "Section 17 of the Registration Act, 1908 mandates compulsory registration of instruments transferring title or interest in immovable property valued at ₹100 or more at the jurisdictional Sub-Registrar Office. Stamp duty and registration fees are state subjects; exact percentages, women-buyer concessions, and circle/guidance values must be verified on the respective State Department of Stamps & Registration portal."
+  },
+  {
+    "source_title": "Income Tax Act, 1961 — Property TDS & Capital Gains",
+    "source_url": "https://www.incometax.gov.in",
+    "tags": ["tax", "tds", "194-ia", "50 lakh", "capital gains", "section 54", "54f", "gst"],
+    "state": "All India",
+    "excerpt": "Under Section 194-IA of the Income Tax Act, a buyer purchasing immovable property (other than agricultural land) for consideration or stamp duty value of ₹50 lakh or more must deduct 1% TDS and deposit it via Form 26QB. Long-term capital gains exemptions on residential property reinvestment are governed by Sections 54 and 54F subject to statutory holding periods and conditions; verify current Finance Act rates on incometax.gov.in."
+  },
+  {
+    "source_title": "Reserve Bank of India (RBI) — Housing Finance Guidelines",
+    "source_url": "https://www.rbi.org.in",
+    "tags": ["home loan", "rbi", "ltv", "emi", "interest", "floating rate", "foreclosure", "prepayment"],
+    "state": "All India",
+    "excerpt": "RBI regulates housing finance companies and banks on home loan Loan-to-Value (LTV) slabs, external benchmark-linked floating interest rates (e.g., repo-linked), and bars banks/HFCs from charging foreclosure or pre-payment penalties on floating-rate term loans sanctioned to individual borrowers for non-business purposes."
+  },
+  {
+    "source_title": "Property Due Diligence Documents (India)",
+    "source_url": "https://www.indiacode.nic.in",
+    "tags": ["documents", "ec", "encumbrance certificate", "khata", "patta", "mutation", "oc", "cc", "mother deed", "flat"],
+    "state": "All India",
+    "excerpt": "Key verification documents for buying property in India include: Title/Sale Deed and chain of Mother Deeds, Encumbrance Certificate (EC) from the Sub-Registrar confirming absence of registered mortgages/charges, approved building plan, Occupancy Certificate (OC) / Completion Certificate (CC) for ready properties, municipal property tax receipts, and local revenue/mutation record (such as Khata in Karnataka, Patta/Chitta in Tamil Nadu, or 7/12 extract in Maharashtra)."
+  },
+  {
+    "source_title": "Karnataka RERA & Kaveri Registration Portals",
+    "source_url": "https://rera.karnataka.gov.in",
+    "tags": ["karnataka", "bengaluru", "bangalore", "mysuru", "davangere", "kaveri", "khata", "ec", "stamp duty"],
+    "state": "Karnataka",
+    "excerpt": "In Karnataka, project registrations and buyer complaints are handled via Karnataka RERA (rera.karnataka.gov.in). Property registration, Encumbrance Certificates (EC), and guidance value checks are administered by the Department of Stamps and Registration through Kaveri Online Services (kaveri.karnataka.gov.in). Municipal property records use A-Khata/B-Khata or e-Swathu/e-Aasthi depending on jurisdiction."
+  },
+  {
+    "source_title": "Maharashtra MahaRERA & IGR Registration Portals",
+    "source_url": "https://maharera.maharashtra.gov.in",
+    "tags": ["maharashtra", "mumbai", "pune", "nagpur", "maharera", "igr", "7/12", "satbara", "index ii"],
+    "state": "Maharashtra",
+    "excerpt": "In Maharashtra, project registrations and adjudications are published on MahaRERA (maharera.maharashtra.gov.in). Property registration, stamp duty calculators, Ready Reckoner rates, and Index II searches are managed by the Department of Registration & Stamps (igrmaharashtra.gov.in), while rural land records use 7/12 (Satbara) extracts via Mahabhulekh."
+  },
+  {
+    "source_title": "Tamil Nadu TNRERA & TNREGINET Portals",
+    "source_url": "https://www.rera.tn.gov.in",
+    "tags": ["tamil nadu", "chennai", "coimbatore", "tnrera", "tnreginet", "patta", "chitta", "ec"],
+    "state": "Tamil Nadu",
+    "excerpt": "In Tamil Nadu, project verification is handled on TNRERA (rera.tn.gov.in). Guideline values, Encumbrance Certificates (EC), and deed registration are managed through TNREGINET (tnreginet.gov.in), and land ownership/revenue records use Patta and Chitta extracts."
+  },
+  {
+    "source_title": "Delhi RERA & DORIS Portals",
+    "source_url": "https://rera.delhi.gov.in",
+    "tags": ["delhi", "ncr", "doris", "circle rate", "dda", "rera delhi"],
+    "state": "Delhi NCR",
+    "excerpt": "In NCT of Delhi, RERA project disclosures are available at rera.delhi.gov.in, while online deed registration, Encumbrance Certificates, and circle rate lookups are provided via the Delhi Online Registration Information System (doris.delhigovt.nic.in). For NCR cities in Haryana or UP, verify HRERA or UP RERA respectively."
+  },
+  {
+    "source_title": "Uttar Pradesh UP RERA & IGRSUP Portals",
+    "source_url": "https://www.up-rera.in",
+    "tags": ["uttar pradesh", "noida", "lucknow", "ghaziabad", "up rera", "igrsup", "khatauni"],
+    "state": "Uttar Pradesh",
+    "excerpt": "In Uttar Pradesh (including Noida/Greater Noida/Ghaziabad), RERA registrations are listed on up-rera.in, and property registration, stamp duty, and circle rate records are handled via IGRSUP (igrsup.gov.in), with land records tracked via Bhulekh (Khatauni)."
+  },
+  {
+    "source_title": "Telangana RERA & Registration Portals",
+    "source_url": "https://rera.telangana.gov.in",
+    "tags": ["telangana", "hyderabad", "tsrera", "registration", "ec", "dharani"],
+    "state": "Telangana",
+    "excerpt": "In Telangana, RERA project registrations are on rera.telangana.gov.in, while non-agricultural registration, market values, and Encumbrance Certificates are handled via the Registration & Stamps Department (registration.telangana.gov.in)."
+  }
+]
